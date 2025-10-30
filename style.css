@@ -1,0 +1,73 @@
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #faf9fc;
+  padding: 40px;
+}
+
+.receipt-container {
+  width: 600px;
+  background: #cfcdfb;
+  /* border: 2px solid #d32f2f; */
+  border-radius: 10px;
+  padding: 20px 40px;
+  margin: auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+}
+
+.header {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 90px;
+  height: auto;
+  margin-right: 20px;
+}
+
+.header-text h1 {
+  color: #d32f2f;
+  font-size: 22px;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.header-text span {
+  font-size: 16px;
+}
+
+.header-text p {
+  margin: 3px 0;
+  font-size: 13px;
+  color: #444;
+ 
+}
+
+hr {
+  border: 1px solid #d32f2f;
+  margin: 20px 0;
+}
+
+.details, .amount {
+  font-size: 14px;
+  color: #222;
+  line-height: 1.6;
+}
+
+.amount p {
+  margin: 6px 0;
+}
+
+.footer {
+  text-align: right;
+  margin-top: 40px;
+ 
+}
+
+.sign-line {
+  border-top: 1px solid #000;
+  width: 150px;
+  margin-left: auto;
+  margin-top:5px;
+}
